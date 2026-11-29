@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T21:05Z",
- "games": 152,
- "predicted": 0.6622,
- "actual": 0.6711,
- "summary": "152 favorites graded: market said 66.2%, they actually won 67.1%.",
+ "updated": "2026-11-29T23:06Z",
+ "games": 156,
+ "predicted": 0.6645,
+ "actual": 0.6795,
+ "summary": "156 favorites graded: market said 66.4%, they actually won 67.9%.",
  "buckets": [
   {
    "range": "50-60%",
@@ -13,21 +13,21 @@
   },
   {
    "range": "60-70%",
-   "n": 47,
-   "predicted": 0.6477,
-   "actual": 0.6809
+   "n": 48,
+   "predicted": 0.6478,
+   "actual": 0.6875
   },
   {
    "range": "70-80%",
-   "n": 33,
-   "predicted": 0.7483,
-   "actual": 0.697
+   "n": 35,
+   "predicted": 0.7476,
+   "actual": 0.7143
   },
   {
    "range": "80-90%",
-   "n": 18,
-   "predicted": 0.8313,
-   "actual": 0.8889
+   "n": 19,
+   "predicted": 0.8342,
+   "actual": 0.8947
   },
   {
    "range": "90-100%",
@@ -123,11 +123,11 @@
   }
  ],
  "sim": {
-  "n": 154,
-  "winner_acc": 0.6797,
-  "margin_mae": 8.71,
-  "total_mae": 10.76,
-  "brier": 0.2098,
+  "n": 158,
+  "winner_acc": 0.6879,
+  "margin_mae": 8.59,
+  "total_mae": 10.74,
+  "brier": 0.2064,
   "by_version": {
    "1": {
     "n": 16,
@@ -140,9 +140,9 @@
     "brier": 0.2069
    },
    "7": {
-    "n": 122,
-    "margin_mae": 9.06,
-    "brier": 0.2075
+    "n": 126,
+    "margin_mae": 8.89,
+    "brier": 0.2033
    }
   }
  },

@@ -150,3 +150,7 @@
 {"date": "2026-11-27", "week": 12, "matchup": "DEN @ PIT", "fav": "DEN", "p_fav": 0.58571, "odds": -156.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "DEN 5 - PIT 27"}
 {"date": "2026-11-29", "week": 12, "matchup": "NO @ CIN", "fav": "CIN", "p_fav": 0.825, "odds": -600.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NO 9 - CIN 19"}
 {"date": "2026-11-29", "week": 12, "matchup": "ATL @ MIN", "fav": "MIN", "p_fav": 0.73282, "odds": -320.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "ATL 14 - MIN 28"}
+{"date": "2026-11-29", "week": 12, "matchup": "TEN @ JAX", "fav": "JAX", "p_fav": 0.88696, "odds": -1200.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "TEN 20 - JAX 37"}
+{"date": "2026-11-29", "week": 12, "matchup": "BAL @ HOU", "fav": "HOU", "p_fav": 0.73692, "odds": -330.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "BAL 23 - HOU 26"}
+{"date": "2026-11-29", "week": 12, "matchup": "NYG @ IND", "fav": "NYG", "p_fav": 0.73692, "odds": -330.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYG 34 - IND 30"}
+{"date": "2026-11-29", "week": 12, "matchup": "NYJ @ MIA", "fav": "NYJ", "p_fav": 0.65153, "odds": -210.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYJ 23 - MIA 12"}
