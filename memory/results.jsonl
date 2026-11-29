@@ -148,3 +148,5 @@
 {"date": "2026-11-26", "week": 12, "matchup": "PHI @ DAL", "fav": "DAL", "p_fav": 0.79549, "odds": -480.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "PHI 39 - DAL 38"}
 {"date": "2026-11-26", "week": 12, "matchup": "KC @ BUF", "fav": "BUF", "p_fav": 0.58237, "odds": -154.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "KC 10 - BUF 13"}
 {"date": "2026-11-27", "week": 12, "matchup": "DEN @ PIT", "fav": "DEN", "p_fav": 0.58571, "odds": -156.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "DEN 5 - PIT 27"}
+{"date": "2026-11-29", "week": 12, "matchup": "NO @ CIN", "fav": "CIN", "p_fav": 0.825, "odds": -600.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NO 9 - CIN 19"}
+{"date": "2026-11-29", "week": 12, "matchup": "ATL @ MIN", "fav": "MIN", "p_fav": 0.73282, "odds": -320.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "ATL 14 - MIN 28"}

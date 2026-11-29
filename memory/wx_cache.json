@@ -92,7 +92,7 @@
 },
 "ARI 2026-11-29 16": {
 "roof": "retract",
-"temp": 76,
+"temp": 75,
 "wind": 5,
 "gust": null,
 "pop": 0,
@@ -103,7 +103,7 @@
 "temp": 66,
 "wind": 16,
 "gust": null,
-"pop": 19,
+"pop": 22,
 "src": "nws"
 },
 "CLE 2026-11-29 20": {
