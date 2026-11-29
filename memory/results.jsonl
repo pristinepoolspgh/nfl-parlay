@@ -145,3 +145,6 @@
 {"date": "2026-11-23", "week": 11, "matchup": "CIN @ WSH", "fav": "CIN", "p_fav": 0.70859, "odds": -280.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "CIN 20 - WSH 22"}
 {"date": "2026-11-25", "week": 12, "matchup": "GB @ LAR", "fav": "LAR", "p_fav": 0.56349, "odds": -142.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "GB 13 - LAR 26"}
 {"date": "2026-11-26", "week": 12, "matchup": "CHI @ DET", "fav": "CHI", "p_fav": 0.56349, "odds": -142.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CHI 39 - DET 35"}
+{"date": "2026-11-26", "week": 12, "matchup": "PHI @ DAL", "fav": "DAL", "p_fav": 0.79549, "odds": -480.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "PHI 39 - DAL 38"}
+{"date": "2026-11-26", "week": 12, "matchup": "KC @ BUF", "fav": "BUF", "p_fav": 0.58237, "odds": -154.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "KC 10 - BUF 13"}
+{"date": "2026-11-27", "week": 12, "matchup": "DEN @ PIT", "fav": "DEN", "p_fav": 0.58571, "odds": -156.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "DEN 5 - PIT 27"}

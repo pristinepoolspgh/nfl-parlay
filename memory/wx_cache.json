@@ -52,47 +52,47 @@
 },
 "JAX 2026-11-29 13": {
 "roof": "open",
-"temp": 65,
-"wind": 7,
+"temp": 70,
+"wind": 10,
 "gust": null,
-"pop": 0,
+"pop": 16,
 "src": "nws"
 },
 "CIN 2026-11-29 13": {
 "roof": "open",
 "temp": 51,
-"wind": 13,
+"wind": 10,
 "gust": null,
-"pop": 97,
+"pop": 83,
 "src": "nws"
 },
 "HOU 2026-11-29 13": {
 "roof": "retract",
-"temp": 68,
-"wind": 15,
+"temp": 67,
+"wind": 20,
 "gust": null,
 "pop": 0,
 "src": "nws"
 },
 "IND 2026-11-29 13": {
 "roof": "retract",
-"temp": 47,
+"temp": 48,
 "wind": 10,
 "gust": null,
-"pop": 98,
+"pop": 95,
 "src": "nws"
 },
 "MIA 2026-11-29 13": {
 "roof": "open",
-"temp": 77,
-"wind": 6,
+"temp": 80,
+"wind": 9,
 "gust": null,
-"pop": 11,
+"pop": 4,
 "src": "nws"
 },
 "ARI 2026-11-29 16": {
 "roof": "retract",
-"temp": 77,
+"temp": 76,
 "wind": 5,
 "gust": null,
 "pop": 0,
@@ -100,18 +100,18 @@
 },
 "SF 2026-11-29 16": {
 "roof": "open",
-"temp": 64,
-"wind": 14,
+"temp": 66,
+"wind": 17,
 "gust": null,
-"pop": 73,
+"pop": 33,
 "src": "nws"
 },
 "CLE 2026-11-29 20": {
 "roof": "open",
 "temp": 47,
-"wind": 14,
+"wind": 9,
 "gust": null,
-"pop": 96,
+"pop": 99,
 "src": "nws"
 },
 "TB 2026-11-30 20": {
@@ -119,7 +119,7 @@
 "temp": 67,
 "wind": 3,
 "gust": null,
-"pop": 45,
+"pop": 14,
 "src": "nws"
 }
 }
