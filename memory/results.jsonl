@@ -154,3 +154,7 @@
 {"date": "2026-11-29", "week": 12, "matchup": "BAL @ HOU", "fav": "HOU", "p_fav": 0.73692, "odds": -330.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "BAL 23 - HOU 26"}
 {"date": "2026-11-29", "week": 12, "matchup": "NYG @ IND", "fav": "NYG", "p_fav": 0.73692, "odds": -330.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYG 34 - IND 30"}
 {"date": "2026-11-29", "week": 12, "matchup": "NYJ @ MIA", "fav": "NYJ", "p_fav": 0.65153, "odds": -210.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYJ 23 - MIA 12"}
+{"date": "2026-11-29", "week": 12, "matchup": "NE @ LAC", "fav": "LAC", "p_fav": 0.50891, "odds": -112.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "NE 35 - LAC 10"}
+{"date": "2026-11-29", "week": 12, "matchup": "WSH @ ARI", "fav": "WSH", "p_fav": 0.75949, "odds": -375.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "WSH 27 - ARI 17"}
+{"date": "2026-11-29", "week": 12, "matchup": "SEA @ SF", "fav": "SF", "p_fav": 0.60675, "odds": -172.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "SEA 17 - SF 20"}
+{"date": "2026-11-29", "week": 12, "matchup": "LV @ CLE", "fav": "CLE", "p_fav": 0.67779, "odds": -240.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "LV 16 - CLE 13"}

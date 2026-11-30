@@ -116,10 +116,9 @@
 },
 "TB 2026-11-30 20": {
 "roof": "open",
-"temp": 66,
-"wind": 3,
-"gust": null,
-"pop": 9,
-"src": "nws"
+"temp": 70,
+"wind": 5,
+"gust": 10,
+"pop": 17
 }
 }
