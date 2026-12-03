@@ -123,63 +123,63 @@
 },
 "TB 2026-12-06 13": {
 "roof": "open",
-"temp": 80,
-"wind": 7,
+"temp": 82,
+"wind": 8,
 "gust": null,
-"pop": 2,
+"pop": 0,
 "src": "nws"
 },
 "CLE 2026-12-06 13": {
 "roof": "open",
-"temp": 50,
+"temp": 56,
 "wind": 8,
 "gust": null,
-"pop": 52,
+"pop": 88,
 "src": "nws"
 },
 "TEN 2026-12-06 13": {
 "roof": "open",
-"temp": 65,
-"wind": 15,
+"temp": 70,
+"wind": 20,
 "gust": null,
-"pop": 85,
+"pop": 100,
 "src": "nws"
 },
 "NYG 2026-12-06 13": {
 "roof": "open",
-"temp": 52,
-"wind": 5,
+"temp": 51,
+"wind": 8,
 "gust": null,
-"pop": 7,
+"pop": 5,
 "src": "nws"
 },
 "ATL 2026-12-06 13": {
 "roof": "retract",
-"temp": 66,
+"temp": 70,
 "wind": 10,
 "gust": null,
-"pop": 55,
+"pop": 88,
 "src": "nws"
 },
 "CHI 2026-12-06 13": {
 "roof": "open",
-"temp": 49,
-"wind": 5,
+"temp": 52,
+"wind": 20,
 "gust": null,
-"pop": 63,
+"pop": 99,
 "src": "nws"
 },
 "DEN 2026-12-06 16": {
 "roof": "open",
-"temp": 37,
-"wind": 5,
+"temp": 35,
+"wind": 3,
 "gust": null,
-"pop": 20,
+"pop": 44,
 "src": "nws"
 },
 "ARI 2026-12-06 16": {
 "roof": "retract",
-"temp": 64,
+"temp": 62,
 "wind": 0,
 "gust": null,
 "pop": 0,
@@ -187,18 +187,26 @@
 },
 "NE 2026-12-06 16": {
 "roof": "open",
-"temp": 47,
+"temp": 43,
 "wind": 3,
 "gust": null,
-"pop": 4,
+"pop": 1,
 "src": "nws"
 },
 "PIT 2026-12-06 20": {
 "roof": "open",
-"temp": 49,
-"wind": 8,
+"temp": 50,
+"wind": 14,
 "gust": null,
-"pop": 75,
+"pop": 100,
+"src": "nws"
+},
+"SEA 2026-12-07 20": {
+"roof": "open",
+"temp": 47,
+"wind": 2,
+"gust": null,
+"pop": 15,
 "src": "nws"
 }
 }
