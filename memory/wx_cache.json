@@ -171,15 +171,15 @@
 },
 "DEN 2026-12-06 16": {
 "roof": "open",
-"temp": 33,
-"wind": 2,
+"temp": 35,
+"wind": 3,
 "gust": null,
-"pop": 53,
+"pop": 4,
 "src": "nws"
 },
 "ARI 2026-12-06 16": {
 "roof": "retract",
-"temp": 61,
+"temp": 63,
 "wind": 5,
 "gust": null,
 "pop": 0,
