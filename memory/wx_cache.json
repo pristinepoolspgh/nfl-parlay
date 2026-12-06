@@ -139,10 +139,10 @@
 },
 "TEN 2026-12-06 13": {
 "roof": "open",
-"temp": 69,
+"temp": 71,
 "wind": 15,
 "gust": null,
-"pop": 87,
+"pop": 85,
 "src": "nws"
 },
 "NYG 2026-12-06 13": {
@@ -195,10 +195,10 @@
 },
 "PIT 2026-12-06 20": {
 "roof": "open",
-"temp": 60,
-"wind": 13,
+"temp": 58,
+"wind": 15,
 "gust": null,
-"pop": 82,
+"pop": 94,
 "src": "nws"
 },
 "SEA 2026-12-07 20": {
