@@ -163,12 +163,12 @@
 {"date": "2026-11-30", "matchup": "CAR @ TB", "week": 12, "mu_margin": 3.0, "mu_total": 44.0, "p_home": 0.5784, "rr_p_home": 0.5752, "rr_margin": 2.5, "rr_total": 46.36, "v": 7, "as_": 38, "hs": 20}
 {"date": "2026-12-03", "matchup": "KC @ LAR", "week": 13, "mu_margin": -2.5, "mu_total": 43.5, "p_home": 0.4207, "rr_p_home": 0.6219, "rr_margin": 4.1, "rr_total": 44.15, "v": 7, "as_": 17, "hs": 10}
 {"date": "2026-12-06", "matchup": "LAC @ TB", "week": 13, "mu_margin": 6.5, "mu_total": 40.5, "p_home": 0.708, "rr_p_home": 0.6613, "rr_margin": 5.49, "rr_total": 44.27, "v": 7, "as_": 12, "hs": 20}
-{"date": "2026-12-06", "matchup": "CIN @ CLE", "week": 13, "mu_margin": -7.0, "mu_total": 43.0, "p_home": 0.2469, "rr_p_home": 0.2753, "rr_margin": -7.88, "rr_total": 43.19, "v": 7}
-{"date": "2026-12-06", "matchup": "GB @ NO", "week": 13, "mu_margin": -6.5, "mu_total": 44.5, "p_home": 0.2537, "rr_p_home": 0.4203, "rr_margin": -2.66, "rr_total": 44.5, "v": 7}
+{"date": "2026-12-06", "matchup": "CIN @ CLE", "week": 13, "mu_margin": -7.0, "mu_total": 43.0, "p_home": 0.2469, "rr_p_home": 0.2753, "rr_margin": -7.88, "rr_total": 43.19, "v": 7, "as_": 10, "hs": 27}
+{"date": "2026-12-06", "matchup": "GB @ NO", "week": 13, "mu_margin": -6.5, "mu_total": 44.5, "p_home": 0.2537, "rr_p_home": 0.4203, "rr_margin": -2.66, "rr_total": 44.5, "v": 7, "as_": 33, "hs": 20}
 {"date": "2026-12-06", "matchup": "WSH @ TEN", "week": 13, "mu_margin": -5.5, "mu_total": 48.5, "p_home": 0.2905, "rr_p_home": 0.3587, "rr_margin": -4.78, "rr_total": 44.45, "v": 7, "as_": 20, "hs": 27}
-{"date": "2026-12-06", "matchup": "SF @ NYG", "week": 13, "mu_margin": -6.0, "mu_total": 46.5, "p_home": 0.2671, "rr_p_home": 0.3496, "rr_margin": -5.1, "rr_total": 47.69, "v": 7}
-{"date": "2026-12-06", "matchup": "DET @ ATL", "week": 13, "mu_margin": -5.0, "mu_total": 52.5, "p_home": 0.3226, "rr_p_home": 0.3375, "rr_margin": -5.54, "rr_total": 48.41, "v": 7}
-{"date": "2026-12-06", "matchup": "JAX @ CHI", "week": 13, "mu_margin": 3.5, "mu_total": 47.5, "p_home": 0.5939, "rr_p_home": 0.5725, "rr_margin": 2.41, "rr_total": 46.63, "v": 7}
+{"date": "2026-12-06", "matchup": "SF @ NYG", "week": 13, "mu_margin": -6.0, "mu_total": 46.5, "p_home": 0.2671, "rr_p_home": 0.3496, "rr_margin": -5.1, "rr_total": 47.69, "v": 7, "as_": 33, "hs": 23}
+{"date": "2026-12-06", "matchup": "DET @ ATL", "week": 13, "mu_margin": -5.0, "mu_total": 52.5, "p_home": 0.3226, "rr_p_home": 0.3375, "rr_margin": -5.54, "rr_total": 48.41, "v": 7, "as_": 20, "hs": 12}
+{"date": "2026-12-06", "matchup": "JAX @ CHI", "week": 13, "mu_margin": 3.5, "mu_total": 47.5, "p_home": 0.5939, "rr_p_home": 0.5725, "rr_margin": 2.41, "rr_total": 46.63, "v": 7, "as_": 9, "hs": 27}
 {"date": "2026-12-06", "matchup": "MIA @ DEN", "week": 13, "mu_margin": 15.5, "mu_total": 36.0, "p_home": 0.9257, "rr_p_home": 0.8421, "rr_margin": 13.24, "rr_total": 43.09, "v": 7}
 {"date": "2026-12-06", "matchup": "PHI @ ARI", "week": 13, "mu_margin": -4.5, "mu_total": 38.5, "p_home": 0.3544, "rr_p_home": 0.484, "rr_margin": -0.53, "rr_total": 45.37, "v": 7}
 {"date": "2026-12-06", "matchup": "BUF @ NE", "week": 13, "mu_margin": -10.0, "mu_total": 43.0, "p_home": 0.2258, "rr_p_home": 0.2843, "rr_margin": -7.52, "rr_total": 45.37, "v": 7}
