@@ -204,9 +204,9 @@
 "SEA 2026-12-07 20": {
 "roof": "open",
 "temp": 50,
-"wind": 10,
+"wind": 13,
 "gust": null,
-"pop": 36,
+"pop": 25,
 "src": "nws"
 }
 }
