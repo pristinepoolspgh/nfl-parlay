@@ -159,3 +159,4 @@
 {"date": "2026-11-29", "week": 12, "matchup": "SEA @ SF", "fav": "SF", "p_fav": 0.60675, "odds": -172.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "SEA 17 - SF 20"}
 {"date": "2026-11-29", "week": 12, "matchup": "LV @ CLE", "fav": "CLE", "p_fav": 0.67779, "odds": -240.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "LV 16 - CLE 13"}
 {"date": "2026-11-30", "week": 12, "matchup": "CAR @ TB", "fav": "TB", "p_fav": 0.58899, "odds": -158.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "CAR 38 - TB 20"}
+{"date": "2026-12-03", "week": 13, "matchup": "KC @ LAR", "fav": "KC", "p_fav": 0.55066, "odds": -134.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "KC 17 - LAR 10"}
