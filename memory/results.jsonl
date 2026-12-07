@@ -167,3 +167,8 @@
 {"date": "2026-12-06", "week": 13, "matchup": "SF @ NYG", "fav": "SF", "p_fav": 0.70016, "odds": -270.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "SF 33 - NYG 23"}
 {"date": "2026-12-06", "week": 13, "matchup": "DET @ ATL", "fav": "DET", "p_fav": 0.68414, "odds": -245.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DET 20 - ATL 12"}
 {"date": "2026-12-06", "week": 13, "matchup": "JAX @ CHI", "fav": "CHI", "p_fav": 0.6301, "odds": -190.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "JAX 9 - CHI 27"}
+{"date": "2026-12-06", "week": 13, "matchup": "MIA @ DEN", "fav": "DEN", "p_fav": 0.90395, "odds": -1600.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "MIA 10 - DEN 41"}
+{"date": "2026-12-06", "week": 13, "matchup": "PHI @ ARI", "fav": "PHI", "p_fav": 0.65649, "odds": -215.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "PHI 38 - ARI 39"}
+{"date": "2026-12-06", "week": 13, "matchup": "BUF @ NE", "fav": "BUF", "p_fav": 0.81923, "odds": -590.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "BUF 24 - NE 26"}
+{"date": "2026-12-06", "week": 13, "matchup": "CAR @ MIN", "fav": "MIN", "p_fav": 0.71355, "odds": -290.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CAR 17 - MIN 30"}
+{"date": "2026-12-06", "week": 13, "matchup": "HOU @ PIT", "fav": "HOU", "p_fav": 0.57899, "odds": -152.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "HOU 10 - PIT 13"}
