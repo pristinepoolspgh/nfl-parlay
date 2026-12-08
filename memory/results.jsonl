@@ -172,3 +172,4 @@
 {"date": "2026-12-06", "week": 13, "matchup": "BUF @ NE", "fav": "BUF", "p_fav": 0.81923, "odds": -590.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "BUF 24 - NE 26"}
 {"date": "2026-12-06", "week": 13, "matchup": "CAR @ MIN", "fav": "MIN", "p_fav": 0.71355, "odds": -290.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CAR 17 - MIN 30"}
 {"date": "2026-12-06", "week": 13, "matchup": "HOU @ PIT", "fav": "HOU", "p_fav": 0.57899, "odds": -152.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "HOU 10 - PIT 13"}
+{"date": "2026-12-07", "week": 13, "matchup": "DAL @ SEA", "fav": "SEA", "p_fav": 0.73692, "odds": -330.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DAL 10 - SEA 36"}

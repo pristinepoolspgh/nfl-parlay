@@ -13,3 +13,4 @@
 {"date": "2026-11-01", "matchup": "KC @ DEN", "week": 8, "dog": "DEN", "p_mkt": 0.48018, "p_sim": 0.6407, "odds": 100.0, "won": true}
 {"date": "2026-11-08", "matchup": "DAL @ IND", "week": 9, "dog": "IND", "p_mkt": 0.30534, "p_sim": 0.5179, "odds": 215.0, "won": false}
 {"date": "2026-12-03", "matchup": "KC @ LAR", "week": 13, "dog": "LAR", "p_mkt": 0.44934, "p_sim": 0.6219, "odds": 114.0, "won": false}
+{"date": "2026-12-10", "matchup": "MIN @ NE", "week": 14, "dog": "NE", "p_mkt": 0.33099, "p_sim": 0.5232, "odds": 190.0}
