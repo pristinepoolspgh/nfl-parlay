@@ -291,7 +291,7 @@
 },
 "SF 2026-12-13 16": {
 "roof": "open",
-"temp": 57,
+"temp": 58,
 "wind": 6,
 "gust": null,
 "pop": 0,
@@ -310,7 +310,7 @@
 "temp": 68,
 "wind": 10,
 "gust": null,
-"pop": 99,
+"pop": 73,
 "src": "nws"
 }
 }
