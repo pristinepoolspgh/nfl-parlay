@@ -243,11 +243,10 @@
 },
 "PHI 2026-12-13 13": {
 "roof": "open",
-"temp": 56,
+"temp": 53,
 "wind": 10,
-"gust": null,
-"pop": 1,
-"src": "nws"
+"gust": 22,
+"pop": 1
 },
 "NYJ 2026-12-13 13": {
 "roof": "open",
@@ -267,25 +266,26 @@
 },
 "WSH 2026-12-13 13": {
 "roof": "open",
+"temp": 54,
+"wind": 11,
+"gust": 25,
+"pop": 1
+},
+"BAL 2026-12-13 13": {
+"roof": "open",
 "temp": 55,
 "wind": 9,
 "gust": null,
 "pop": 2,
 "src": "nws"
 },
-"BAL 2026-12-13 13": {
-"roof": "open",
-"temp": 55,
-"wind": 11,
-"gust": 23,
-"pop": 1
-},
 "SEA 2026-12-13 16": {
 "roof": "open",
 "temp": 47,
-"wind": 6,
-"gust": 12,
-"pop": 47
+"wind": 5,
+"gust": null,
+"pop": 83,
+"src": "nws"
 },
 "SF 2026-12-13 16": {
 "roof": "open",
@@ -305,10 +305,9 @@
 },
 "JAX 2026-12-14 20": {
 "roof": "open",
-"temp": 68,
-"wind": 10,
-"gust": null,
-"pop": 99,
-"src": "nws"
+"temp": 62,
+"wind": 1,
+"gust": 3,
+"pop": 54
 }
 }
