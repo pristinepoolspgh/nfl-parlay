@@ -299,8 +299,8 @@
 },
 "GB 2026-12-13 20": {
 "roof": "open",
-"temp": 31,
-"wind": 6,
+"temp": 33,
+"wind": 3,
 "gust": null,
 "pop": 0,
 "src": "nws"
