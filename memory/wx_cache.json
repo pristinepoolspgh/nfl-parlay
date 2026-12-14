@@ -308,9 +308,9 @@
 "JAX 2026-12-14 20": {
 "roof": "open",
 "temp": 68,
-"wind": 10,
+"wind": 12,
 "gust": null,
-"pop": 73,
+"pop": 59,
 "src": "nws"
 }
 }

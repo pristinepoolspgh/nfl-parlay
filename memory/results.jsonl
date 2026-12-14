@@ -183,3 +183,7 @@
 {"date": "2026-12-13", "week": 14, "matchup": "KC @ CIN", "fav": "KC", "p_fav": 0.57071, "odds": -146.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "KC 20 - CIN 30"}
 {"date": "2026-12-13", "week": 14, "matchup": "HOU @ WSH", "fav": "HOU", "p_fav": 0.56349, "odds": -142.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "HOU 19 - WSH 22"}
 {"date": "2026-12-13", "week": 14, "matchup": "TB @ BAL", "fav": "BAL", "p_fav": 0.54274, "odds": -130.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "TB 33 - BAL 32"}
+{"date": "2026-12-13", "week": 14, "matchup": "LAC @ LV", "fav": "LV", "p_fav": 0.61262, "odds": -176.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "LAC 41 - LV 18"}
+{"date": "2026-12-13", "week": 14, "matchup": "NYG @ SEA", "fav": "SEA", "p_fav": 0.73692, "odds": -330.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYG 10 - SEA 38"}
+{"date": "2026-12-13", "week": 14, "matchup": "LAR @ SF", "fav": "SF", "p_fav": 0.70016, "odds": -270.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "LAR 12 - SF 27"}
+{"date": "2026-12-13", "week": 14, "matchup": "BUF @ GB", "fav": "BUF", "p_fav": 0.55831, "odds": -138.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "BUF 40 - GB 37"}

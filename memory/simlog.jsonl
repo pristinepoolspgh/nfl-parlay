@@ -185,8 +185,8 @@
 {"date": "2026-12-13", "matchup": "KC @ CIN", "week": 14, "mu_margin": -2.5, "mu_total": 47.5, "p_home": 0.4207, "rr_p_home": 0.5034, "rr_margin": 0.11, "rr_total": 44.28, "v": 7, "as_": 20, "hs": 30}
 {"date": "2026-12-13", "matchup": "HOU @ WSH", "week": 14, "mu_margin": -2.5, "mu_total": 45.0, "p_home": 0.4207, "rr_p_home": 0.4428, "rr_margin": -1.9, "rr_total": 45.5, "v": 7, "as_": 19, "hs": 22}
 {"date": "2026-12-13", "matchup": "TB @ BAL", "week": 14, "mu_margin": 2.0, "mu_total": 43.5, "p_home": 0.5438, "rr_p_home": 0.5255, "rr_margin": 0.84, "rr_total": 46.45, "v": 7, "as_": 33, "hs": 32}
-{"date": "2026-12-13", "matchup": "LAC @ LV", "week": 14, "mu_margin": 2.5, "mu_total": 44.0, "p_home": 0.5612, "rr_p_home": 0.6546, "rr_margin": 5.25, "rr_total": 45.3, "v": 7}
-{"date": "2026-12-13", "matchup": "NYG @ SEA", "week": 14, "mu_margin": 7.0, "mu_total": 40.5, "p_home": 0.7272, "rr_p_home": 0.7257, "rr_margin": 7.92, "rr_total": 44.94, "v": 7}
-{"date": "2026-12-13", "matchup": "LAR @ SF", "week": 14, "mu_margin": 6.0, "mu_total": 46.5, "p_home": 0.6854, "rr_p_home": 0.6736, "rr_margin": 5.94, "rr_total": 47.22, "v": 7}
-{"date": "2026-12-13", "matchup": "BUF @ GB", "week": 14, "mu_margin": -2.0, "mu_total": 48.5, "p_home": 0.4348, "rr_p_home": 0.3823, "rr_margin": -3.95, "rr_total": 47.13, "v": 7}
+{"date": "2026-12-13", "matchup": "LAC @ LV", "week": 14, "mu_margin": 2.5, "mu_total": 44.0, "p_home": 0.5612, "rr_p_home": 0.6546, "rr_margin": 5.25, "rr_total": 45.3, "v": 7, "as_": 41, "hs": 18}
+{"date": "2026-12-13", "matchup": "NYG @ SEA", "week": 14, "mu_margin": 7.0, "mu_total": 40.5, "p_home": 0.7272, "rr_p_home": 0.7257, "rr_margin": 7.92, "rr_total": 44.94, "v": 7, "as_": 10, "hs": 38}
+{"date": "2026-12-13", "matchup": "LAR @ SF", "week": 14, "mu_margin": 6.0, "mu_total": 46.5, "p_home": 0.6854, "rr_p_home": 0.6736, "rr_margin": 5.94, "rr_total": 47.22, "v": 7, "as_": 12, "hs": 27}
+{"date": "2026-12-13", "matchup": "BUF @ GB", "week": 14, "mu_margin": -2.0, "mu_total": 48.5, "p_home": 0.4348, "rr_p_home": 0.3823, "rr_margin": -3.95, "rr_total": 47.13, "v": 7, "as_": 40, "hs": 37}
 {"date": "2026-12-14", "matchup": "PIT @ JAX", "week": 14, "mu_margin": 6.5, "mu_total": 41.0, "p_home": 0.708, "rr_p_home": 0.6051, "rr_margin": 3.52, "rr_total": 44.21, "v": 7}
