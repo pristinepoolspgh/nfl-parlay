@@ -190,9 +190,9 @@
 {"date": "2026-12-13", "matchup": "LAR @ SF", "week": 14, "mu_margin": 6.0, "mu_total": 46.5, "p_home": 0.6854, "rr_p_home": 0.6736, "rr_margin": 5.94, "rr_total": 47.22, "v": 7, "as_": 12, "hs": 27}
 {"date": "2026-12-13", "matchup": "BUF @ GB", "week": 14, "mu_margin": -2.0, "mu_total": 48.5, "p_home": 0.4348, "rr_p_home": 0.3823, "rr_margin": -3.95, "rr_total": 47.13, "v": 7, "as_": 40, "hs": 37}
 {"date": "2026-12-14", "matchup": "PIT @ JAX", "week": 14, "mu_margin": 6.5, "mu_total": 41.0, "p_home": 0.708, "rr_p_home": 0.6051, "rr_margin": 3.52, "rr_total": 44.21, "v": 7, "as_": 9, "hs": 27}
-{"date": "2026-12-17", "matchup": "SF @ LAC", "week": 15, "mu_margin": -11.5, "mu_total": 50.0, "p_home": 0.191, "rr_p_home": 0.1917, "rr_margin": -11.5, "rr_total": 46.06, "v": 7}
-{"date": "2026-12-19", "matchup": "SEA @ PHI", "week": 15, "mu_margin": -11.5, "mu_total": 39.0, "p_home": 0.191, "rr_p_home": 0.137, "rr_margin": -14.44, "rr_total": 41.72, "v": 7}
-{"date": "2026-12-19", "matchup": "CHI @ BUF", "week": 15, "mu_margin": 2.5, "mu_total": 56.5, "p_home": 0.5612, "rr_p_home": 0.5723, "rr_margin": 2.4, "rr_total": 49.25, "v": 7}
+{"date": "2026-12-17", "matchup": "SF @ LAC", "week": 15, "mu_margin": -11.5, "mu_total": 50.0, "p_home": 0.191, "rr_p_home": 0.1917, "rr_margin": -11.5, "rr_total": 46.06, "v": 7, "as_": 31, "hs": 21}
+{"date": "2026-12-19", "matchup": "SEA @ PHI", "week": 15, "mu_margin": -11.5, "mu_total": 39.0, "p_home": 0.191, "rr_p_home": 0.137, "rr_margin": -14.44, "rr_total": 41.72, "v": 7, "as_": 25, "hs": 17}
+{"date": "2026-12-19", "matchup": "CHI @ BUF", "week": 15, "mu_margin": 2.5, "mu_total": 56.5, "p_home": 0.5612, "rr_p_home": 0.5723, "rr_margin": 2.4, "rr_total": 49.25, "v": 7, "as_": 28, "hs": 34}
 {"date": "2026-12-20", "matchup": "MIA @ GB", "week": 15, "mu_margin": 13.5, "mu_total": 43.0, "p_home": 0.8911, "rr_p_home": 0.7899, "rr_margin": 10.64, "rr_total": 45.04, "v": 7}
 {"date": "2026-12-20", "matchup": "NO @ TB", "week": 15, "mu_margin": 6.5, "mu_total": 43.0, "p_home": 0.708, "rr_p_home": 0.7693, "rr_margin": 9.72, "rr_total": 44.1, "v": 7}
 {"date": "2026-12-20", "matchup": "ATL @ WSH", "week": 15, "mu_margin": 6.0, "mu_total": 42.0, "p_home": 0.6854, "rr_p_home": 0.6418, "rr_margin": 4.8, "rr_total": 45.35, "v": 7}

@@ -188,3 +188,6 @@
 {"date": "2026-12-13", "week": 14, "matchup": "LAR @ SF", "fav": "SF", "p_fav": 0.70016, "odds": -270.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "LAR 12 - SF 27"}
 {"date": "2026-12-13", "week": 14, "matchup": "BUF @ GB", "fav": "BUF", "p_fav": 0.55831, "odds": -138.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "BUF 40 - GB 37"}
 {"date": "2026-12-14", "week": 14, "matchup": "PIT @ JAX", "fav": "JAX", "p_fav": 0.71355, "odds": -290.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "PIT 9 - JAX 27"}
+{"date": "2026-12-17", "week": 15, "matchup": "SF @ LAC", "fav": "SF", "p_fav": 0.85437, "odds": -800.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "SF 31 - LAC 21"}
+{"date": "2026-12-19", "week": 15, "matchup": "SEA @ PHI", "fav": "SEA", "p_fav": 0.85656, "odds": -820.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "SEA 25 - PHI 17"}
+{"date": "2026-12-19", "week": 15, "matchup": "CHI @ BUF", "fav": "BUF", "p_fav": 0.56349, "odds": -142.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CHI 28 - BUF 34"}
