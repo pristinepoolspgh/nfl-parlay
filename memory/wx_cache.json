@@ -395,7 +395,7 @@
 },
 "ARI 2026-12-20 16": {
 "roof": "retract",
-"temp": 71,
+"temp": 72,
 "wind": 5,
 "gust": null,
 "pop": 0,
@@ -403,7 +403,7 @@
 },
 "KC 2026-12-21 20": {
 "roof": "open",
-"temp": 58,
+"temp": 59,
 "wind": 20,
 "gust": null,
 "pop": 0,
