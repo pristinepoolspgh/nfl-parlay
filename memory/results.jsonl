@@ -194,3 +194,7 @@
 {"date": "2026-12-20", "week": 15, "matchup": "MIA @ GB", "fav": "GB", "p_fav": 0.88421, "odds": -1150.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "MIA 7 - GB 28"}
 {"date": "2026-12-20", "week": 15, "matchup": "ATL @ WSH", "fav": "WSH", "p_fav": 0.70016, "odds": -270.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "ATL 22 - WSH 21"}
 {"date": "2026-12-20", "week": 15, "matchup": "CLE @ NYG", "fav": "NYG", "p_fav": 0.57423, "odds": -148.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CLE 13 - NYG 21"}
+{"date": "2026-12-20", "week": 15, "matchup": "NO @ TB", "fav": "TB", "p_fav": 0.73282, "odds": -320.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "NO 32 - TB 20"}
+{"date": "2026-12-20", "week": 15, "matchup": "CIN @ CAR", "fav": "CIN", "p_fav": 0.63865, "odds": -198.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "CIN 20 - CAR 45"}
+{"date": "2026-12-20", "week": 15, "matchup": "JAX @ HOU", "fav": "HOU", "p_fav": 0.52422, "odds": -120.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "JAX 16 - HOU 10"}
+{"date": "2026-12-20", "week": 15, "matchup": "IND @ TEN", "fav": "TEN", "p_fav": 0.50891, "odds": -112.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "IND 14 - TEN 20"}
