@@ -201,8 +201,8 @@
 {"date": "2026-12-20", "matchup": "BAL @ PIT", "week": 15, "mu_margin": 2.5, "mu_total": 38.5, "p_home": 0.5612, "rr_p_home": 0.7128, "rr_margin": 7.41, "rr_total": 45.42, "v": 7, "as_": 13, "hs": 13}
 {"date": "2026-12-20", "matchup": "JAX @ HOU", "week": 15, "mu_margin": 0.5, "mu_total": 44.5, "p_home": 0.4918, "rr_p_home": 0.4142, "rr_margin": -2.86, "rr_total": 45.19, "v": 7, "as_": 16, "hs": 10}
 {"date": "2026-12-20", "matchup": "IND @ TEN", "week": 15, "mu_margin": 0.5, "mu_total": 48.5, "p_home": 0.4918, "rr_p_home": 0.4503, "rr_margin": -1.65, "rr_total": 47.68, "v": 7, "as_": 14, "hs": 20}
-{"date": "2026-12-20", "matchup": "NYJ @ ARI", "week": 15, "mu_margin": -3.5, "mu_total": 44.0, "p_home": 0.3937, "rr_p_home": 0.5231, "rr_margin": 0.76, "rr_total": 47.05, "v": 7}
-{"date": "2026-12-20", "matchup": "DEN @ LV", "week": 15, "mu_margin": -6.0, "mu_total": 44.5, "p_home": 0.2671, "rr_p_home": 0.2767, "rr_margin": -7.82, "rr_total": 46.19, "v": 7}
-{"date": "2026-12-20", "matchup": "DAL @ LAR", "week": 15, "mu_margin": 4.0, "mu_total": 51.5, "p_home": 0.6092, "rr_p_home": 0.7209, "rr_margin": 7.73, "rr_total": 50.86, "v": 7}
-{"date": "2026-12-20", "matchup": "DET @ MIN", "week": 15, "mu_margin": 3.0, "mu_total": 45.0, "p_home": 0.5784, "rr_p_home": 0.5536, "rr_margin": 1.78, "rr_total": 44.49, "v": 7}
+{"date": "2026-12-20", "matchup": "NYJ @ ARI", "week": 15, "mu_margin": -3.5, "mu_total": 44.0, "p_home": 0.3937, "rr_p_home": 0.5231, "rr_margin": 0.76, "rr_total": 47.05, "v": 7, "as_": 35, "hs": 14}
+{"date": "2026-12-20", "matchup": "DEN @ LV", "week": 15, "mu_margin": -6.0, "mu_total": 44.5, "p_home": 0.2671, "rr_p_home": 0.2767, "rr_margin": -7.82, "rr_total": 46.19, "v": 7, "as_": 31, "hs": 30}
+{"date": "2026-12-20", "matchup": "DAL @ LAR", "week": 15, "mu_margin": 4.0, "mu_total": 51.5, "p_home": 0.6092, "rr_p_home": 0.7209, "rr_margin": 7.73, "rr_total": 50.86, "v": 7, "as_": 23, "hs": 30}
+{"date": "2026-12-20", "matchup": "DET @ MIN", "week": 15, "mu_margin": 3.0, "mu_total": 45.0, "p_home": 0.5784, "rr_p_home": 0.5536, "rr_margin": 1.78, "rr_total": 44.49, "v": 7, "as_": 27, "hs": 24}
 {"date": "2026-12-21", "matchup": "NE @ KC", "week": 15, "mu_margin": 10.5, "mu_total": 38.0, "p_home": 0.8209, "rr_p_home": 0.686, "rr_margin": 6.4, "rr_total": 41.28, "v": 7}

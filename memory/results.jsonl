@@ -198,3 +198,7 @@
 {"date": "2026-12-20", "week": 15, "matchup": "CIN @ CAR", "fav": "CIN", "p_fav": 0.63865, "odds": -198.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "CIN 20 - CAR 45"}
 {"date": "2026-12-20", "week": 15, "matchup": "JAX @ HOU", "fav": "HOU", "p_fav": 0.52422, "odds": -120.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "JAX 16 - HOU 10"}
 {"date": "2026-12-20", "week": 15, "matchup": "IND @ TEN", "fav": "TEN", "p_fav": 0.50891, "odds": -112.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "IND 14 - TEN 20"}
+{"date": "2026-12-20", "week": 15, "matchup": "NYJ @ ARI", "fav": "NYJ", "p_fav": 0.62562, "odds": -188.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYJ 35 - ARI 14"}
+{"date": "2026-12-20", "week": 15, "matchup": "DEN @ LV", "fav": "DEN", "p_fav": 0.71745, "odds": -295.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DEN 31 - LV 30"}
+{"date": "2026-12-20", "week": 15, "matchup": "DAL @ LAR", "fav": "LAR", "p_fav": 0.65153, "odds": -210.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DAL 23 - LAR 30"}
+{"date": "2026-12-20", "week": 15, "matchup": "DET @ MIN", "fav": "MIN", "p_fav": 0.62475, "odds": -186.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "DET 27 - MIN 24"}
