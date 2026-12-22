@@ -202,3 +202,4 @@
 {"date": "2026-12-20", "week": 15, "matchup": "DEN @ LV", "fav": "DEN", "p_fav": 0.71745, "odds": -295.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DEN 31 - LV 30"}
 {"date": "2026-12-20", "week": 15, "matchup": "DAL @ LAR", "fav": "LAR", "p_fav": 0.65153, "odds": -210.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DAL 23 - LAR 30"}
 {"date": "2026-12-20", "week": 15, "matchup": "DET @ MIN", "fav": "MIN", "p_fav": 0.62475, "odds": -186.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "DET 27 - MIN 24"}
+{"date": "2026-12-21", "week": 15, "matchup": "NE @ KC", "fav": "KC", "p_fav": 0.82198, "odds": -590.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "NE 23 - KC 20"}

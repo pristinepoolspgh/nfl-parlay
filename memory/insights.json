@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T23:10Z",
- "games": 204,
- "predicted": 0.6673,
- "actual": 0.6667,
- "summary": "204 favorites graded: market said 66.7%, they actually won 66.7%.",
+ "updated": "2026-12-22T13:03Z",
+ "games": 205,
+ "predicted": 0.668,
+ "actual": 0.6634,
+ "summary": "205 favorites graded: market said 66.8%, they actually won 66.3%.",
  "buckets": [
   {
    "range": "50-60%",
@@ -25,9 +25,9 @@
   },
   {
    "range": "80-90%",
-   "n": 24,
-   "predicted": 0.8361,
-   "actual": 0.875
+   "n": 25,
+   "predicted": 0.8355,
+   "actual": 0.84
   },
   {
    "range": "90-100%",
@@ -43,6 +43,13 @@
    "fav": "LAR",
    "p_fav": 0.87005,
    "score": "ARI 18 - LAR 16"
+  },
+  {
+   "week": 15,
+   "matchup": "NE @ KC",
+   "fav": "KC",
+   "p_fav": 0.82198,
+   "score": "NE 23 - KC 20"
   },
   {
    "week": 13,
@@ -113,21 +120,14 @@
    "fav": "TB",
    "p_fav": 0.73282,
    "score": "NO 32 - TB 20"
-  },
-  {
-   "week": 2,
-   "matchup": "LV @ LAC",
-   "fav": "LAC",
-   "p_fav": 0.72575,
-   "score": "LV 26 - LAC 14"
   }
  ],
  "sim": {
-  "n": 207,
-  "winner_acc": 0.678,
-  "margin_mae": 8.84,
-  "total_mae": 10.71,
-  "brier": 0.2066,
+  "n": 208,
+  "winner_acc": 0.6748,
+  "margin_mae": 8.86,
+  "total_mae": 10.68,
+  "brier": 0.2089,
   "by_version": {
    "1": {
     "n": 16,
@@ -140,9 +140,9 @@
     "brier": 0.2069
    },
    "7": {
-    "n": 175,
-    "margin_mae": 9.1,
-    "brier": 0.2045
+    "n": 176,
+    "margin_mae": 9.12,
+    "brier": 0.2071
    }
   }
  },
