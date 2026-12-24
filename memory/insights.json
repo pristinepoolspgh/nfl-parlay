@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:03Z",
+ "updated": "2026-12-24T23:12Z",
  "games": 205,
  "predicted": 0.668,
  "actual": 0.6634,
@@ -147,40 +147,12 @@
   }
  },
  "upset_calls": {
-  "calls": 16,
+  "calls": 20,
   "graded": 15,
   "won": 7,
   "implied": 0.4173,
   "net_per_100": 82.59,
   "recent": [
-   {
-    "week": 6,
-    "matchup": "NO @ NYG",
-    "dog": "NYG",
-    "odds": -104.0,
-    "won": false
-   },
-   {
-    "week": 6,
-    "matchup": "DAL @ GB",
-    "dog": "GB",
-    "odds": -108.0,
-    "won": true
-   },
-   {
-    "week": 7,
-    "matchup": "NE @ CHI",
-    "dog": "NE",
-    "odds": 132.0,
-    "won": false
-   },
-   {
-    "week": 8,
-    "matchup": "MIN @ DET",
-    "dog": "MIN",
-    "odds": 144.0,
-    "won": false
-   },
    {
     "week": 8,
     "matchup": "KC @ DEN",
@@ -208,6 +180,34 @@
     "dog": "NE",
     "odds": 190.0,
     "won": false
+   },
+   {
+    "week": 16,
+    "matchup": "CLE @ BAL",
+    "dog": "CLE",
+    "odds": 134.0,
+    "won": null
+   },
+   {
+    "week": 16,
+    "matchup": "TEN @ LV",
+    "dog": "TEN",
+    "odds": 126.0,
+    "won": null
+   },
+   {
+    "week": 16,
+    "matchup": "TB @ ATL",
+    "dog": "ATL",
+    "odds": 130.0,
+    "won": null
+   },
+   {
+    "week": 16,
+    "matchup": "NE @ NYJ",
+    "dog": "NE",
+    "odds": 124.0,
+    "won": null
    }
   ]
  },
