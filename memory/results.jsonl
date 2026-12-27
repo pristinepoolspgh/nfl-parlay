@@ -210,3 +210,8 @@
 {"date": "2026-12-26", "week": 16, "matchup": "CIN @ IND", "fav": "CIN", "p_fav": 0.74022, "odds": -335.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CIN 41 - IND 23"}
 {"date": "2026-12-26", "week": 16, "matchup": "WSH @ MIN", "fav": "MIN", "p_fav": 0.74719, "odds": -350.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "WSH 17 - MIN 10"}
 {"date": "2026-12-27", "week": 16, "matchup": "NE @ NYJ", "fav": "NYJ", "p_fav": 0.54274, "odds": -130.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NE 0 - NYJ 34"}
+{"date": "2026-12-27", "week": 16, "matchup": "ARI @ NO", "fav": "NO", "p_fav": 0.71745, "odds": -295.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "ARI 16 - NO 41"}
+{"date": "2026-12-27", "week": 16, "matchup": "LAC @ MIA", "fav": "LAC", "p_fav": 0.6613, "odds": -220.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "LAC 22 - MIA 20"}
+{"date": "2026-12-27", "week": 16, "matchup": "TB @ ATL", "fav": "TB", "p_fav": 0.60072, "odds": -168.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "TB 26 - ATL 9"}
+{"date": "2026-12-27", "week": 16, "matchup": "CAR @ PIT", "fav": "CAR", "p_fav": 0.59653, "odds": -164.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CAR 16 - PIT 6"}
+{"date": "2026-12-27", "week": 16, "matchup": "CLE @ BAL", "fav": "BAL", "p_fav": 0.56349, "odds": -142.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CLE 20 - BAL 23"}
