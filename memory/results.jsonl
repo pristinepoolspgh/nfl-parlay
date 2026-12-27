@@ -209,3 +209,4 @@
 {"date": "2026-12-25", "week": 16, "matchup": "LAR @ SEA", "fav": "SEA", "p_fav": 0.63865, "odds": -198.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "LAR 13 - SEA 20"}
 {"date": "2026-12-26", "week": 16, "matchup": "CIN @ IND", "fav": "CIN", "p_fav": 0.74022, "odds": -335.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CIN 41 - IND 23"}
 {"date": "2026-12-26", "week": 16, "matchup": "WSH @ MIN", "fav": "MIN", "p_fav": 0.74719, "odds": -350.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "WSH 17 - MIN 10"}
+{"date": "2026-12-27", "week": 16, "matchup": "NE @ NYJ", "fav": "NYJ", "p_fav": 0.54274, "odds": -130.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NE 0 - NYJ 34"}
