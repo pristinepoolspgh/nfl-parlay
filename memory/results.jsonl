@@ -203,3 +203,9 @@
 {"date": "2026-12-20", "week": 15, "matchup": "DAL @ LAR", "fav": "LAR", "p_fav": 0.65153, "odds": -210.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "DAL 23 - LAR 30"}
 {"date": "2026-12-20", "week": 15, "matchup": "DET @ MIN", "fav": "MIN", "p_fav": 0.62475, "odds": -186.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "DET 27 - MIN 24"}
 {"date": "2026-12-21", "week": 15, "matchup": "NE @ KC", "fav": "KC", "p_fav": 0.82198, "odds": -590.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "NE 23 - KC 20"}
+{"date": "2026-12-24", "week": 16, "matchup": "HOU @ PHI", "fav": "HOU", "p_fav": 0.75322, "odds": -360.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "HOU 17 - PHI 13"}
+{"date": "2026-12-25", "week": 16, "matchup": "GB @ CHI", "fav": "CHI", "p_fav": 0.64115, "odds": -200.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "GB 19 - CHI 21"}
+{"date": "2026-12-25", "week": 16, "matchup": "BUF @ DEN", "fav": "BUF", "p_fav": 0.6027, "odds": -168.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "BUF 24 - DEN 20"}
+{"date": "2026-12-25", "week": 16, "matchup": "LAR @ SEA", "fav": "SEA", "p_fav": 0.63865, "odds": -198.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "LAR 13 - SEA 20"}
+{"date": "2026-12-26", "week": 16, "matchup": "CIN @ IND", "fav": "CIN", "p_fav": 0.74022, "odds": -335.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "CIN 41 - IND 23"}
+{"date": "2026-12-26", "week": 16, "matchup": "WSH @ MIN", "fav": "MIN", "p_fav": 0.74719, "odds": -350.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "WSH 17 - MIN 10"}
