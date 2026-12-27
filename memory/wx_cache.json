@@ -430,15 +430,16 @@
 },
 "ATL 2026-12-27 13": {
 "roof": "retract",
-"temp": 44,
+"temp": 40,
 "wind": 5,
-"gust": 6,
-"pop": 25
+"gust": null,
+"pop": 35,
+"src": "nws"
 },
 "PIT 2026-12-27 13": {
 "roof": "open",
 "temp": 45,
-"wind": 6,
+"wind": 7,
 "gust": null,
 "pop": 0,
 "src": "nws"
@@ -453,10 +454,11 @@
 },
 "NYJ 2026-12-27 13": {
 "roof": "open",
-"temp": 46,
+"temp": 47,
 "wind": 2,
-"gust": 9,
-"pop": 1
+"gust": null,
+"pop": 2,
+"src": "nws"
 },
 "KC 2026-12-27 16": {
 "roof": "open",
