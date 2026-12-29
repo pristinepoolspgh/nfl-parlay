@@ -221,4 +221,20 @@
 {"date": "2026-12-27", "matchup": "TEN @ LV", "week": 16, "mu_margin": 2.5, "mu_total": 52.0, "p_home": 0.5612, "rr_p_home": 0.5861, "rr_margin": 2.87, "rr_total": 48.14, "v": 7, "as_": 10, "hs": 16}
 {"date": "2026-12-27", "matchup": "SF @ KC", "week": 16, "mu_margin": -3.0, "mu_total": 47.5, "p_home": 0.4071, "rr_p_home": 0.3653, "rr_margin": -4.54, "rr_total": 45.39, "v": 7, "as_": 9, "hs": 20}
 {"date": "2026-12-27", "matchup": "JAX @ DAL", "week": 16, "mu_margin": -4.0, "mu_total": 54.0, "p_home": 0.3777, "rr_p_home": 0.3008, "rr_margin": -6.89, "rr_total": 50.76, "v": 7, "as_": 30, "hs": 24}
-{"date": "2026-12-28", "matchup": "NYG @ DET", "week": 16, "mu_margin": 6.0, "mu_total": 49.0, "p_home": 0.6854, "rr_p_home": 0.7032, "rr_margin": 7.04, "rr_total": 48.64, "v": 7}
+{"date": "2026-12-28", "matchup": "NYG @ DET", "week": 16, "mu_margin": 6.0, "mu_total": 49.0, "p_home": 0.6854, "rr_p_home": 0.7032, "rr_margin": 7.04, "rr_total": 48.64, "v": 7, "as_": 10, "hs": 17}
+{"date": "2026-12-31", "matchup": "BAL @ CIN", "week": 17, "mu_margin": 8.5, "mu_total": 52.0, "p_home": 0.7646, "rr_p_home": 0.7055, "rr_margin": 7.13, "rr_total": 49.02, "v": 7}
+{"date": "2027-01-02", "matchup": "WSH @ JAX", "week": 17, "mu_margin": 7.0, "mu_total": 45.5, "p_home": 0.7272, "rr_p_home": 0.7578, "rr_margin": 9.23, "rr_total": 45.27, "v": 7}
+{"date": "2027-01-02", "matchup": "KC @ LAC", "week": 17, "mu_margin": -7.0, "mu_total": 43.5, "p_home": 0.2469, "rr_p_home": 0.3095, "rr_margin": -6.56, "rr_total": 42.45, "v": 7}
+{"date": "2027-01-03", "matchup": "BUF @ MIA", "week": 17, "mu_margin": -17.0, "mu_total": 44.0, "p_home": 0.0882, "rr_p_home": 0.0707, "rr_margin": -19.42, "rr_total": 44.78, "v": 7}
+{"date": "2027-01-03", "matchup": "IND @ CLE", "week": 17, "mu_margin": 5.5, "mu_total": 40.0, "p_home": 0.6622, "rr_p_home": 0.6724, "rr_margin": 5.9, "rr_total": 43.9, "v": 7}
+{"date": "2027-01-03", "matchup": "MIN @ NYJ", "week": 17, "mu_margin": -4.5, "mu_total": 37.5, "p_home": 0.3544, "rr_p_home": 0.4375, "rr_margin": -2.08, "rr_total": 41.66, "v": 7}
+{"date": "2027-01-03", "matchup": "LAR @ TB", "week": 17, "mu_margin": -4.0, "mu_total": 41.0, "p_home": 0.3777, "rr_p_home": 0.4004, "rr_margin": -3.33, "rr_total": 45.13, "v": 7}
+{"date": "2027-01-03", "matchup": "SEA @ CAR", "week": 17, "mu_margin": -3.0, "mu_total": 44.5, "p_home": 0.4071, "rr_p_home": 0.4133, "rr_margin": -2.89, "rr_total": 46.07, "v": 7}
+{"date": "2027-01-03", "matchup": "NO @ ATL", "week": 17, "mu_margin": -3.0, "mu_total": 45.0, "p_home": 0.4071, "rr_p_home": 0.6051, "rr_margin": 3.52, "rr_total": 43.55, "v": 7}
+{"date": "2027-01-03", "matchup": "NYG @ DAL", "week": 17, "mu_margin": 2.5, "mu_total": 53.0, "p_home": 0.5612, "rr_p_home": 0.4727, "rr_margin": -0.9, "rr_total": 50.97, "v": 7}
+{"date": "2027-01-03", "matchup": "PIT @ TEN", "week": 17, "mu_margin": -1.5, "mu_total": 38.0, "p_home": 0.4479, "rr_p_home": 0.3333, "rr_margin": -5.69, "rr_total": 43.38, "v": 7}
+{"date": "2027-01-03", "matchup": "LV @ ARI", "week": 17, "mu_margin": -5.5, "mu_total": 46.5, "p_home": 0.2905, "rr_p_home": 0.4498, "rr_margin": -1.66, "rr_total": 48.43, "v": 7}
+{"date": "2027-01-03", "matchup": "PHI @ SF", "week": 17, "mu_margin": 17.0, "mu_total": 41.0, "p_home": 0.9146, "rr_p_home": 0.8887, "rr_margin": 16.1, "rr_total": 41.79, "v": 7}
+{"date": "2027-01-03", "matchup": "DET @ CHI", "week": 17, "mu_margin": 4.0, "mu_total": 51.5, "p_home": 0.6092, "rr_p_home": 0.5921, "rr_margin": 3.08, "rr_total": 49.02, "v": 7}
+{"date": "2027-01-03", "matchup": "DEN @ NE", "week": 17, "mu_margin": -3.0, "mu_total": 39.0, "p_home": 0.4071, "rr_p_home": 0.3529, "rr_margin": -4.98, "rr_total": 42.32, "v": 7}
+{"date": "2027-01-04", "matchup": "HOU @ GB", "week": 17, "mu_margin": 3.5, "mu_total": 42.5, "p_home": 0.5939, "rr_p_home": 0.5788, "rr_margin": 2.62, "rr_total": 44.45, "v": 7}

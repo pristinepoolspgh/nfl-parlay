@@ -218,3 +218,4 @@
 {"date": "2026-12-27", "week": 16, "matchup": "TEN @ LV", "fav": "LV", "p_fav": 0.57423, "odds": -148.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "TEN 10 - LV 16"}
 {"date": "2026-12-27", "week": 16, "matchup": "SF @ KC", "fav": "SF", "p_fav": 0.60675, "odds": -172.0, "source": "fanduel", "fav_won": false, "upset": true, "score": "SF 9 - KC 20"}
 {"date": "2026-12-27", "week": 16, "matchup": "JAX @ DAL", "fav": "JAX", "p_fav": 0.64642, "odds": -205.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "JAX 30 - DAL 24"}
+{"date": "2026-12-28", "week": 16, "matchup": "NYG @ DET", "fav": "DET", "p_fav": 0.70859, "odds": -280.0, "source": "fanduel", "fav_won": true, "upset": false, "score": "NYG 10 - DET 17"}
