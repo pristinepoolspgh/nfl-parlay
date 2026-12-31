@@ -1,12 +1,4 @@
 {
-"TEN 2026-12-06 13": {
-"roof": "open",
-"temp": 71,
-"wind": 15,
-"gust": null,
-"pop": 85,
-"src": "nws"
-},
 "NYG 2026-12-06 13": {
 "roof": "open",
 "temp": 50,
@@ -368,55 +360,55 @@
 },
 "CIN 2026-12-31 20": {
 "roof": "open",
-"temp": 36,
-"wind": 1,
+"temp": 34,
+"wind": 2,
 "gust": null,
 "pop": 0,
 "src": "nws"
 },
 "JAX 2027-01-02 16": {
 "roof": "open",
-"temp": 64,
-"wind": 5,
+"temp": 63,
+"wind": 6,
 "gust": null,
-"pop": 1,
+"pop": 0,
 "src": "nws"
 },
 "MIA 2027-01-03 13": {
 "roof": "open",
-"temp": 74,
-"wind": 9,
+"temp": 72,
+"wind": 7,
 "gust": null,
-"pop": 9,
+"pop": 1,
 "src": "nws"
 },
 "CLE 2027-01-03 13": {
 "roof": "open",
-"temp": 40,
-"wind": 6,
+"temp": 41,
+"wind": 7,
 "gust": null,
 "pop": 0,
 "src": "nws"
 },
 "NYJ 2027-01-03 13": {
 "roof": "open",
-"temp": 39,
+"temp": 40,
 "wind": 8,
 "gust": null,
-"pop": 6,
+"pop": 0,
 "src": "nws"
 },
 "TB 2027-01-03 13": {
 "roof": "open",
 "temp": 69,
-"wind": 8,
+"wind": 7,
 "gust": null,
 "pop": 0,
 "src": "nws"
 },
 "CAR 2027-01-03 13": {
 "roof": "open",
-"temp": 48,
+"temp": 49,
 "wind": 3,
 "gust": null,
 "pop": 0,
@@ -432,7 +424,7 @@
 },
 "DAL 2027-01-03 13": {
 "roof": "retract",
-"temp": 67,
+"temp": 69,
 "wind": 15,
 "gust": null,
 "pop": 8,
@@ -440,15 +432,15 @@
 },
 "TEN 2027-01-03 13": {
 "roof": "open",
-"temp": 56,
+"temp": 59,
 "wind": 10,
 "gust": null,
-"pop": 4,
+"pop": 3,
 "src": "nws"
 },
 "ARI 2027-01-03 16": {
 "roof": "retract",
-"temp": 61,
+"temp": 59,
 "wind": 0,
 "gust": null,
 "pop": 0,
@@ -456,26 +448,34 @@
 },
 "SF 2027-01-03 16": {
 "roof": "open",
-"temp": 58,
-"wind": 20,
+"temp": 56,
+"wind": 9,
 "gust": null,
-"pop": 76,
+"pop": 80,
 "src": "nws"
 },
 "CHI 2027-01-03 16": {
 "roof": "open",
-"temp": 44,
-"wind": 10,
+"temp": 46,
+"wind": 15,
 "gust": null,
-"pop": 8,
+"pop": 2,
 "src": "nws"
 },
 "NE 2027-01-03 20": {
 "roof": "open",
-"temp": 27,
+"temp": 29,
 "wind": 5,
 "gust": null,
-"pop": 7,
+"pop": 0,
+"src": "nws"
+},
+"GB 2027-01-04 20": {
+"roof": "open",
+"temp": 45,
+"wind": 10,
+"gust": null,
+"pop": 43,
 "src": "nws"
 }
 }
